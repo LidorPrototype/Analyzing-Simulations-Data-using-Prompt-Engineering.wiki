@@ -1,4 +1,4 @@
-#### Logs table of the Analyzing-Simulations-Data-using-Prompt-Engineering project!
+**Logs table of the Analyzing-Simulations-Data-using-Prompt-Engineering project!**
 
 |     Date     | Second Header                                                                                      |
 | ------------ | -------------------------------------------------------------------------------------------------- |
