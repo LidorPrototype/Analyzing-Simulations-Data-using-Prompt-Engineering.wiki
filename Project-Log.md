@@ -1,6 +1,6 @@
 **Logs table of the Analyzing-Simulations-Data-using-Prompt-Engineering project!**
 
 |     Date     | Second Header                                                                                      |
-| ------------ | -------------------------------------------------------------------------------------------------- |
+| :----------- | :------------------------------------------------------------------------------------------------- |
 |  22/01/2024  | First meeting with the moderator of the project, discussing first assignments                      |
 |  05/02/2024  | Moderator meeting, discussing proposal report and validating assignments from the previous session |
