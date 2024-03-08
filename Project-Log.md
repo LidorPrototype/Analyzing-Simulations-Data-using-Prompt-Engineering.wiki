@@ -1,8 +1,9 @@
 **Logs table of the Analyzing-Simulations-Data-using-Prompt-Engineering project!**
 
-|     Date     | Second Header                                                                                      |
-| :----------- | :------------------------------------------------------------------------------------------------- |
-|  22/01/2024  | First meeting with the moderator of the project, discussing first assignments                      |
-|  05/02/2024  | Moderator meeting, discussing proposal report and validating assignments from the previous session |
-|  12/02/2024  | Moderator meeting, finalizing the proposal report and deciding on next tasks and diagrams to build |
-|  04/03/2024  | Moderator meeting, Missions overview, Research overview, Further instructions and tasks            |
+|     Date     | Second Header                                                                                                              |
+| :----------- | :------------------------------------------------------------------------------------------------------------------------- |
+|  22/01/2024  | First meeting with the moderator of the project, discussing first assignments                                              |
+|  05/02/2024  | Moderator meeting, discussing proposal report and validating assignments from the previous session                         |
+|  12/02/2024  | Moderator meeting, finalizing the proposal report and deciding on next tasks and diagrams to build                         |
+|  04/03/2024  | Moderator meeting, Missions overview, Research overview, Further instructions and tasks                                    |
+|  08/03/2024  | Added an Excel file with the in-depth comparison of the final models that we are considering, started studying on LoRA     |
