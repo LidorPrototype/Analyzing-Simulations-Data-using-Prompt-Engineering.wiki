@@ -7,3 +7,6 @@
 |  12/02/2024  | Moderator meeting, finalizing the proposal report and deciding on next tasks and diagrams to build                                 |
 |  04/03/2024  | Moderator meeting, Missions overview, Research overview, Further instructions and tasks                                            |
 |  08/03/2024  | Added an Excel file with the in-depth comparison of the final models that we are considering, started studying on LoRA + LangChain |
+|  11/03/2024  | Moderator meeting, Missions overview, Research is finished and final models selection                                              |
+|  28/03/2024  | Moderator meeting, need to start preparing the dataset and apply a dummy implementation on top of the college GPU (practice with it the job sending context |
+|  07/04/2024  | ... |
