@@ -11,3 +11,4 @@
 |  28/03/2024  | Moderator meeting, need to start preparing the dataset and apply a dummy implementation on top of the college GPU (practice with it the job sending context |
 |  29/03/2024  | QLoRA summary added, in case we will need to use QLoRA and not just a simple LoRA                                                  |
 |  12/04/2024  | General updates, and added a dummy code for using the selected model and applying LoRA fine-tunning on it with dummy dataset       |
+|  16/04/2024  |       |
