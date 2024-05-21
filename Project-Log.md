@@ -13,4 +13,5 @@
 |  12/04/2024  | General updates, and added a dummy code for using the selected model and applying LoRA fine-tunning on it with a dummy dataset     |
 |  16/04/2024  | Moderator meeting, Alpha report submission, data collection finalizing, added (and decided on) new tasks to prepare the dataset and research on ways to feed it to the model, as our input should be 5 CSV files |
 |  01/05/2024  | Added script for organization of the raw data                                                                                      |
-|  06/05/2024  | Moderator meeting, overview of everything and discussion of next tasks, and added script for creating a hugging face dataset from our data |
+|  06/05/2024  | Moderator meeting, an overview of everything and discussion of next tasks, and added a script for creating a hugging face dataset from our data |
+|  20/05/2024  | Moderator meeting, prompts types overview plus model selection edit, next thing gonna apply a full training session on 1 of them and try and apply for 2 more plus multi-step |
