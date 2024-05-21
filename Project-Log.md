@@ -15,3 +15,4 @@
 |  01/05/2024  | Added script for organization of the raw data                                                                                      |
 |  06/05/2024  | Moderator meeting, an overview of everything and discussion of next tasks, and added a script for creating a hugging face dataset from our data |
 |  20/05/2024  | Moderator meeting, prompts types overview plus model selection edit, next thing gonna apply a full training session on 1 of them and try and apply for 2 more plus multi-step |
+|  21/05/2024  | Research update, added scripts for final preprocessing, hugging face processing, and semi-final training for Falcon-7B-Instruct |
