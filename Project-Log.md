@@ -17,4 +17,5 @@
 |  20/05/2024  | Moderator meeting, prompts types overview plus model selection edit, next thing going to apply a full training session on 1 of them and try and apply for 2 more plus multi-step |
 |  21/05/2024  | Research update, added scripts for final preprocessing, hugging face processing, and semi-final training for Falcon-7B-Instruct |
 |  23/05/2024  | Results are at 60%-70% need to tweak the parameters and retrain, added 3 more models for testing (promising new ones) |
-|  08/06/2024  | Added a research training Excel log file in which every parameter experiment will be recorder and updated on each model to be tested |
+|  08/06/2024  | Added a research training Excel log file in which every parameter experiment will be recorded and updated on each model to be tested |
+|  21/06/2024  | Added the Kendall Tau Distance and the Spearman's Rank Correlation Coefficient tests and split to a eval and test datasets too |
