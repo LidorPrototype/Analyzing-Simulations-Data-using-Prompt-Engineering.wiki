@@ -19,4 +19,5 @@
 |  23/05/2024  | Results are at 60%-70% need to tweak the parameters and retrain, added 3 more models for testing (promising new ones) |
 |  08/06/2024  | Added a research training Excel log file in which every parameter experiment will be recorded and updated on each model to be tested |
 |  21/06/2024  | Added the Kendall Tau Distance and the Spearman's Rank Correlation Coefficient tests and split to an eval and test datasets too |
-|  24/06/2024  | Created the structure of the UI for the project, not sure that it will be used but because training and testing takes time I created a UI and tested in on AzureOpenAI models |
+|  24/06/2024  | Created the structure of the UI for the project, not sure that it will be used but because training and testing take time I created a UI and tested in on AzureOpenAI models |
+|  09/07/2024  | Multiple experiments on the training and testing parameters, started creating graphs too |
