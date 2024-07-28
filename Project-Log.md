@@ -24,3 +24,4 @@
 |  16/07/2024  | Moderator meeting, started working on final report too, and finalized the training |
 |  19/07/2024  | Modle testing for presentation video, multiple meetings with Ephi from IT for fixing problems and publishing the platform to the college servers |
 |  23/07/2024  | Dummy platform with AzureOpenAI on the college servers worked, need to swap and then fix local model issues |
+|  28/07/2024  | Platform testing on Codespaces before publishing on public college server, Ephi is assigned to the issues |
